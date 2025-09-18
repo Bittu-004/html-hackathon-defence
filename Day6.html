@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Hackathon</title>
+</head>
+<body topmargin="0" leftmargin="0" bgcolor="Cornsilk">
+    <!-- header section -->
+  <header>
+        <table bgcolor="tomato" width="100%" cellpadding="8">
+            <tr>
+                <td><font color="black"><h1>Quick Re</h1></font></td>
+                
+                <td><a href="index.html"><font color="black">Home</font></a></td>
+
+                <td><a href="Day1.html"><font color="black">Day 1</font></a></td>
+
+                <td><a href="Day2.html"><font color="black">Day 2</font></a></td>
+
+                <td><a href="Day3.html"><font color="black">Day 3</font></a></td>
+
+                <td><a href="Day4.html"><font color="black">Day 4</font></a></td>
+
+                <td><a href="Day5.html"><font color="black">Day 5</font></a></td>
+
+                <td><a href="Day6.html"><font color="black">Day 6</font></a></td>
+            </tr>
+        </table>
+    </header>
+
+    <!-- main section -->
+    <main>
+        <h1 align="center"><font face="Verdana">Topic: Deploy Your First Project | Media Tag | Multi Page Website |</font></h1>
+
+        <center>
+            <iframe 
+                src="https://youtube.com/embed/NGYp1zCBthk" 
+                frameborder="0"
+                width="600"
+                height="350" 
+                title="day5 yt"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </center>
+        <hr>
+
+        <h2 align="center">‎ ‎👉The key takeaway is learning to move from single, static HTML pages to a dynamic, multi-page website with rich media, and finally publish it online for everyone to access.</h2><br>
+
+        <h3 align="center"><font face="Verdana">🔹Detailed Notes & Important Topics</font></h3>
+
+        <h3 align="center"><font face="Stands">1. Adding Media to Your Webpage 🎵
+</font></h3>
+
+        <ul>
+            <li><b><font face="sans-serif"></font>Audio Files:</b></li><br>
+            <ul>
+                <li>Use the <b>audio</b> tag.</li><br>
+                <li>The <b>src</b> attribute points to your audio file (e.g., <b>src="song.mp3"</b>)</li><br>
+                <li>You must add the <b>controls</b> attribute <b>(&lt;audio src="song.mp3" controls&gt;)</b> to show the play, pause, and volume controls.</li><br>
+                <li><b>Best Practice:</b> Nest &lt;source&gt; tags inside the &lt;audio&gt; tag to provide different audio formats (like .mp3 and .ogg). This ensures the audio will play on all web browsers.</li><br>
+            </ul>
+            <audio src="./Jhupat-Jhupat-Aabe-Dai.mp3" controls></audio>
+        </ul>
+
+        <ul>
+            <li><b><font face="sans-serif"></font>Video Files:</b></li><br>
+            <ul>
+                <li>Use the <b>&lt;video&gt;</b> tag.</li><br>
+                <li>It works just like the audio tag: use <b>src</b> for the file and add <b>controls</b> to see the player.</li><br>
+                <li>You can set the <b>height</b> and <b>width</b> attributes to control the size of the video player.</li><br>
+                <video src="./Get_Ready_for_Biggest_Launch__DEFENSE_(1080p).mp4" height="150px" width="250px" controls></video>
+            </ul>
+        </ul>
+
+        <ul>
+            <li><b><font face="sans-serif"></font>Embedding YouTube Videos:</b></li><br>
+            <ul>
+                <li>This is the easiest way to add video without hosting the files yourself.</li><br>
+                <li>Use the <b>&lt;iframe&gt;</b> tag.</li><br>
+                <li>On any YouTube video, click "Share," then "Embed," and copy the <b>&lt;iframe&gt;</b> code they provide.</li><br>
+                <li>Paste this code directly into your HTML.</li><br>
+                <iframe
+                src="https://youtube.com/embed/C6QYjZI5E_U" 
+                frameborder="0"
+                width="250"
+                height="150" 
+                title="day5 yt"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+                ></iframe>
+            </ul>
+        </ul>
+        <hr>
+
+        <h3 align="center"><font face="Stands">2. Building a Multi-Page Website 📂
+            </font></h3>
+            <p>‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎A real website has multiple pages (Home, About, Contact, etc.). Here’s how to link them together.</p>
+
+            <ul>
+                <li>File Structure: Create separate HTML files for each page in your project folder (e.g., index.html, about.html, contact.html).</li><br>
+
+                <ul>
+                    <li><b>Navigation:</b></li><br>
+                    <ul>
+                        <li>In your <b>&lt;header&gt;</b>, create a navigation menu using an unordered list <b>(&lt;ul&gt;)</b>.</li><br>
+
+                        <li>Each list item <b>(&lt;li&gt;)</b> will contain an anchor tag <b>(&lt;a&gt;)</b> that links to another page.</li><br>
+
+                        <li>The <b>href</b> attribute of the anchor tag points to the HTML file you want to link to <b>(e.g., &lt;a href="contact.html">Contact Us&lt;/a&gt;)</b>.</li><br>
+                    </ul>
+                </ul>
+
+                    <ul>
+                        <li><b>Consistent Structure:</b>Copy the <b>&lt;header&gt;</b> (with the navigation) and <b>&lt;footer&gt;</b> sections and paste them into every HTML file. This keeps the look and feel consistent across all pages. The <b>&lt;main&gt;</b> content is what will be unique on each page.</li><br>
+                    </ul>
+
+                    <ul>
+                        <li><b>HTML Entities:</b> The video shows how to add a copyright symbol (©) in the footer using the HTML entity &copy;.</li>
+                    </ul>
+            </ul>
+            <hr>
+
+            <h3 align="center"><font face="Stands">3. Deploying Your Website with Netlify 🚀
+            </font></h3>
+
+            <p>‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎✨This process makes your website live on the internet.</p>
+
+            <ol>
+                <li><b>Organize:</b> Make sure all your files (HTML, images, videos) are in one main project folder.</li><br>
+
+                <li><b>Sign Up:</b> Go to <b>Netlify.com</b> and sign up for a free account.</li><br>
+
+                <li><b>Deploy:</b> Find the section that says "Add new site" and choose "Deploy manually."</li><br>
+
+                <li><b>Drag and Drop:</b> Simply <b>drag your entire project folder</b> and drop it into the upload area on the Netlify website.</li><br>
+
+                <li>Done! Netlify will upload your files and give you a live, public URL (like random-name-123.netlify.app). You can click this link to see your website online and share it with anyone!</li><br>
+
+                <center>
+                    <img src="./Screenshot 2025-09-16 114716.png" height="250px" width="450px" alt="deploy_net">
+                </center>
+
+            </ol>
+
+    </main>
+
+    <!-- footer section -->
+    <footer>
+        <hr>
+        <p align="center">
+            <b>Defence Course</b> – Working of Internet &amp; HTML  
+            <br><br>
+            &copy; 2025 Bittu Dewangan. All rights reserved.
+            <br><br>
+
+            <!-- simple navigation links -->
+            <a href="index.html">Home</a> |
+        </p>
+    </footer>
+   
+</body>
+</html>
